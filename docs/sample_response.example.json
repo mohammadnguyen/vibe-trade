@@ -1,0 +1,44 @@
+{
+  "_comment": "Reference shape of GET /v5/execution/list (category=linear), based on Bybit's public V5 docs. Numbers are returned as STRINGS — keep them as strings and wrap in Decimal. This is a placeholder: run probe.py to overwrite docs/sample_response.json (gitignored) with your account's real response, then trust that for field names. Verify current fields against https://bybit-exchange.github.io/docs/v5/order/execution",
+  "retCode": 0,
+  "retMsg": "OK",
+  "result": {
+    "category": "linear",
+    "list": [
+      {
+        "symbol": "SOLUSDT",
+        "orderId": "00000000-0000-0000-0000-000000000000",
+        "orderLinkId": "",
+        "side": "Buy",
+        "orderPrice": "140.00",
+        "orderQty": "10",
+        "leavesQty": "0",
+        "createType": "CreateByUser",
+        "orderType": "Limit",
+        "stopOrderType": "",
+        "execFee": "0.0231",
+        "execId": "aaaaaaaa-0000-1111-2222-333333333333",
+        "execPrice": "139.80",
+        "execQty": "3",
+        "execType": "Trade",
+        "execValue": "419.40",
+        "execTime": "1785000000000",
+        "feeCurrency": "",
+        "isMaker": false,
+        "feeRate": "0.00055",
+        "tradeIv": "",
+        "markIv": "",
+        "markPrice": "139.82",
+        "indexPrice": "",
+        "underlyingPrice": "",
+        "blockTradeId": "",
+        "closedSize": "0",
+        "seq": 1234567890,
+        "positionIdx": 0
+      }
+    ],
+    "nextPageCursor": "page_token_string%3D%3D"
+  },
+  "retExtInfo": {},
+  "time": 1785000000123
+}

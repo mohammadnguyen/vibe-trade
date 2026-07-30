@@ -1,0 +1,22 @@
+# Secrets — never commit
+.env
+
+# Raw exchange dumps: immutable, append-only, potentially large, and contain
+# your real trade data. Kept out of git on purpose (see CLAUDE.md).
+raw/
+
+# The real probe output contains live account/trade data. The committed
+# reference is docs/sample_response.example.json instead.
+docs/sample_response.json
+
+# Local database (derived — rebuildable from raw/ via build.py)
+*.sqlite
+*.sqlite3
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/

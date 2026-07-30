@@ -1,0 +1,4 @@
+# Dependencies for the data-ingestion stage (probe.py, dump.py).
+# Downstream stages (build.py, mcp.py, the web app) add their own deps later.
+requests>=2.31
+python-dotenv>=1.0
