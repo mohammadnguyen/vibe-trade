@@ -26,6 +26,10 @@ code is being built in the deliberate order below.
 
 ## Getting started
 
+New here? Follow **[`TUTORIAL.md`](TUTORIAL.md)** — a full step-by-step walkthrough
+from installing Python to landing your first data, with a troubleshooting table.
+The short version:
+
 1. **Create a Bybit API key** with the minimum permissions: **read-only**,
    **withdrawal disabled**, **IP-whitelisted**. Worst case for a leaked read-only
    key is trade-data exposure, never loss of funds.
